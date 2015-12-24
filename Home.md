@@ -31,7 +31,7 @@ IS IT TOO LATE NOW TO SAY SORRY? myvar
 ```
 
 ###Declaring variables
-The only variable type in ArnoldC is a 16bit signed integer. A value must be given to the variable when it is declared.
+The only variable type in Fuckboi is a 16bit signed integer. A value must be given to the variable when it is declared.
 
 ```
 YO variablename
